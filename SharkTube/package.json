@@ -7,7 +7,7 @@
     "dev": "sharkord-plugin dev",
     "build": "sharkord-plugin build",
     "setup": "bun scripts/setup.ts",
-    "publish": "bun run publish.ts"
+    "publish": "sharkord-plugin publish"
   },
   "devDependencies": {
     "@types/bun": "latest",
