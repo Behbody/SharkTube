@@ -1,0 +1,10 @@
+{
+  "id": "sharktube",
+  "name": "SharkTube",
+  "author": "behbody",
+  "description": "Watch YouTube videos together in Sharkord.",
+  "homepage": "https://github.com/behbody/SharkTube",
+  "logo": "https://raw.githubusercontent.com/behbody/SharkTube/main/assets/sharktube-logo.png",
+  "sdkVersion": 3,
+  "version": "0.0.1"
+}

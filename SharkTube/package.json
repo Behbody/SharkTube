@@ -1,0 +1,33 @@
+{
+  "name": "sharktube",
+  "version": "0.0.1",
+  "module": "src/server/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "sharkord-plugin dev",
+    "build": "sharkord-plugin build",
+    "setup": "bun scripts/setup.ts",
+    "publish": "bun run publish.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.14"
+  },
+  "peerDependencies": {
+    "react": "^19",
+    "typescript": "^5"
+  },
+  "bun-create": {
+    "start": "bun run setup"
+  },
+  "author": "behbody",
+  "license": "MIT",
+  "homepage": "https://github.com/behbody/SharkTube",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/behbody/SharkTube.git"
+  },
+  "bugs": {
+    "url": "https://github.com/behbody/SharkTube/issues"
+  }
+}
